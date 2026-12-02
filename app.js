@@ -294,6 +294,171 @@ Object.assign(UI_TRANSLATIONS, {
     'تم تصدير تقرير شهر ': 'Exported report for month ', 'هامش الربح: ': 'Profit margin: ',
     ' إلى: ': ' to: '
 });
+// Extra translations added in the hand-over review.
+Object.assign(UI_TRANSLATIONS, {
+    "أخذ لقطة احتياطية سحابية تلقائية قبل الإقفال": "Takes an automatic cloud backup before closing",
+    "أضف متجراً أولاً": "Add a store first",
+    "أكثر تاجر": "Top merchant",
+    "إجمالي الأوردرات": "Total orders",
+    "إجمالي الدورة الكاملة": "Full cycle total",
+    "إجمالي قيمة البضائع": "Total goods value",
+    "إجمالي مبيعات البضائع للمتجر": "Total goods sales for the store",
+    "إيراد التوصيل المُحصّل": "Collected delivery revenue",
+    "استلم": "Picked up",
+    "اضغط هنا لعرضها": "Tap here to view",
+    "الإيراد المحقق فعلياً من الطلبات المغلقة فقط": "Revenue actually earned from closed orders only",
+    "الاسم": "Name",
+    "التحرك للعميل": "Heading to customer",
+    "السبب": "Reason",
+    "الطلبات المغلقة باليومية": "Orders closed in the day",
+    "الفترة المحاسبية": "Accounting period",
+    "الفترة المعروضة": "Period shown",
+    "المبلغ والمدة": "Amount and duration",
+    "المدة": "Duration",
+    "المصروفات المسجلة في هذا التاريخ": "Expenses recorded on this date",
+    "المطلوب": "Required",
+    "المطلوب تحصيله": "To collect",
+    "اليوم الجاري إقفاله": "Day being closed",
+    "بالأرشيف": "in the archive",
+    "بالطريق للمتجر": "On the way to the store",
+    "بدون مندوب": "No rider",
+    "بقيمة": "worth",
+    "بيانات العميل والأصناف": "Customer and item details",
+    "تأكيد التسليم": "Confirm delivery",
+    "تحديث أوردر وصّل": "Wassal order update",
+    "تحرك للعميل الآن": "Heading to customer now",
+    "تحويل المندوب من": "Reassign rider from",
+    "تسليم المرتجع للمتجر": "Hand return to store",
+    "تعديل اسم العميل": "Edit customer name",
+    "تعديل العنوان": "Edit address",
+    "تعديل بيانات المندوب": "Edit rider details",
+    "تعذر حفظ النسخة الاحتياطية السحابية": "Could not save the cloud backup",
+    "تغيير الصلاحية إلى": "Role changed to",
+    "تقرير وصّل المحاسبي": "Wassal accounting report",
+    "تم التوريد والعودة للمكتب": "Remitted and returned to the office",
+    "تم العثور على": "Found",
+    "تم تسليم المرتجع للمتجر والعودة": "Return handed to the store and rider is back",
+    "تمت إعادته للمتجر": "Returned to the store",
+    "تمت استعادة": "Restored",
+    "تواصل مع مدير النظام": "Contact the system admin",
+    "توريد لـ": "Remit to",
+    "تُحصّل من العميل وتُسلّم للتاجر": "Collected from the customer and handed to the merchant",
+    "حمّل نسخة": "Download a copy",
+    "خارج العمل حالياً": "Currently off duty",
+    "دورة حياة الطلب الكاملة": "Full order lifecycle",
+    "رسالة جروب الواتساب": "WhatsApp group message",
+    "رسوم المرتجعات المقفلة": "Closed return fees",
+    "رسوم توصيل المرتجعات": "Return delivery fees",
+    "سبب الإرجاع": "Return reason",
+    "سجل رحلات المندوب في هذه الفترة": "Rider trips in this period",
+    "سلّم بنجاح": "Delivered successfully",
+    "سُلّم": "Delivered",
+    "سُلّم في": "Delivered at",
+    "شعار وصّل": "Wassal logo",
+    "شكراً لتعاملكم مع خدمة وصّل للتوصيل": "Thank you for using Wassal delivery",
+    "صافي المستحق تحصيله": "Net amount to collect",
+    "صافي المستحق للمتجر": "Net amount due to the store",
+    "طلب في الأرشيف مطابق لبحثك": "matching orders in the archive",
+    "طلب لا يزال مفتوحاً في الشارع؛ لن يُحتسب في إيراد اليوم المقفل وسيبقى مفتوحاً لإنهائه في اليوم الجديد": "order is still open on the street; it will not count in the closed day's revenue and stays open to finish in the new day",
+    "طلب مرتجع": "Returned order",
+    "طلع": "Went out",
+    "عرض الطلبات": "View orders",
+    "على جهازك أولاً": "to your device first",
+    "عُهدة بضائع المتاجر": "Store goods custody",
+    "فتح واتساب ويب": "Open WhatsApp Web",
+    "فحص صارم لهيكل البيانات ونوع الحقول قبل الاستعادة": "Strict check of the data structure and field types before restoring",
+    "في الأرشيف": "In the archive",
+    "في الجارية": "In active orders",
+    "كشف أداء المندوب": "Rider performance report",
+    "كشف الأداء": "Performance report",
+    "كشف حساب متجر": "Store statement",
+    "لا توجد أوردرات مسجلة لهذا المتجر في شهر": "No orders registered for this store in month",
+    "لا توجد أوردرات مسجلة لهذا المندوب في هذه الفترة": "No orders registered for this rider in this period",
+    "لا توجد أوردرات مسجلة هذا الشهر لعرض ترتيب المتاجر": "No orders registered this month to rank the stores",
+    "لا توجد مصروفات مسجلة في شهر": "No expenses recorded in month",
+    "لا توجد نتائج مطابقة لـ": "No results matching",
+    "لقطة يدوية": "Manual snapshot",
+    "للمتجر وأصبح المندوب متاحاً بالمكتب": "to the store and the rider is now available at the office",
+    "لم يتم الاستلام": "Not picked up",
+    "لم يتم تغيير أي شيء": "Nothing was changed",
+    "ليست إيراداً للشركة": "not company revenue",
+    "مبالغ البضائع": "Goods amounts",
+    "مبيعات الشهر": "Sales this month",
+    "متجر عملاً مع وصّل هذا الشهر": "stores worked with Wassal this month",
+    "متواجد بالمكتب وجاهز لاستلام أوردرات": "At the office and ready to take orders",
+    "محمياً من": "protected from",
+    "مخفي من قائمة اختيار الطلبات الجديدة": "Hidden from the new-order rider list",
+    "مدة التوصيل": "Delivery time",
+    "مدة الطريق": "Travel time",
+    "مرتجع لـ": "Return to",
+    "مرفوض": "Rejected",
+    "مستلم": "Received",
+    "مصروف عام": "General expense",
+    "مكتمل": "Completed",
+    "من إجمالي أوردرات الشهر بمبيعات موردة قدرها": "of this month's orders, with remitted sales of",
+    "منع تنفيذ صيغ": "Blocks formulas",
+    "مهمة حالية": "Current job",
+    "ناجح،": "Successful,",
+    "نسبة مساهمته في أوردرات الشهر": "His share of this month's orders",
+    "نسخة تلقائية قبل إقفال يومية": "Automatic backup before day closing",
+    "نسخة تلقائية قبل الاستعادة": "Automatic backup before restore",
+    "هذا الحساب غير مفعّل في النظام": "This account is not activated in the system",
+    "وقت الإغلاق والعودة": "Closing and return time",
+    "وقت التجهيز بالمتجر": "Store preparation time",
+    "وقت التحرك": "Dispatch time",
+    "ونسخ رسالة واتساب": "and copy a WhatsApp message",
+    "يحتوي على حالة غير معتمدة": "contains an unsupported status",
+    "يحتوي على رسوم توصيل غير صالحة": "contains an invalid delivery fee",
+    "يحتوي على صيغة تاريخ غير صحيحة": "contains an invalid date format",
+    "يحتوي على مبلغ مالي غير صالح": "contains an invalid amount",
+    "يستحوذ على": "accounts for",
+    "يُخصم رسوم توصيل المرتجعات": "Return delivery fees are deducted",
+    "إجمالي التحصيل": "Total collected",
+    "إجمالي قبل الإلغاء": "Total before cancellation",
+    "إزالة الصنف من الطلب": "Remove item from order",
+    "إلغاء طلب": "Cancel order",
+    "اكتب سبب الإلغاء لتسهيل المراجعة": "Write the cancellation reason to help review",
+    "الطلب تم توريده وإغلاقه؛ لا يمكن تعديل بياناته": "The order was remitted and closed; its data cannot be edited",
+    "الطلب تم توريده وإغلاقه؛ متاح للمراجعة فقط": "The order was remitted and closed; view only",
+    "الطلب مغلق بعد التوريد؛ هذه البيانات للعرض والمراجعة فقط": "The order is closed after remittance; this data is for viewing only",
+    "العميل والمتجر": "Customer and store",
+    "القيمة قبل الإلغاء": "Value before cancellation",
+    "المتاجر الظاهرة": "Stores shown",
+    "بانتظار الإرجاع": "Awaiting return",
+    "بدون أصناف مسجلة": "No items recorded",
+    "بواسطة": "by",
+    "تصفير النظام والحذف غير متاحين للحفاظ على السجلات": "System reset and deletion are disabled to protect the records",
+    "تعديل أصناف الأوردر وأسعارها": "Edit order items and prices",
+    "تعذر حذف المصروف": "Could not delete the expense",
+    "تقارير الطلبات والتحصيلات والعملاء وكشوف حساب الطيارين": "Reports on orders, collections, customers and rider statements",
+    "تم إرجاعه للمتجر": "Returned to the store",
+    "تم إلغاء الطلب": "Order cancelled",
+    "تم استعادة البيانات؛ تم الحفاظ على": "Data restored; kept",
+    "تم حذف المصروف": "Expense deleted",
+    "توصيل قبل الإلغاء": "Delivery before cancellation",
+    "حذف المصروفات متاح لمدير النظام فقط": "Deleting expenses is for the system admin only",
+    "رسوم التوصيل الموردة": "Remitted delivery fees",
+    "رسوم التوصيل قبل الإلغاء": "Delivery fee before cancellation",
+    "رقم الأوردر": "Order number",
+    "سيتم حذف المصروف": "The expense will be deleted",
+    "سيتم دمج السجلات، مع إبقاء الطلبات التي تم توريدها وإغلاقها دون أي تعديل": "Records will be merged; orders that were remitted and closed stay unchanged",
+    "طلب مغلق بعد التوريد": "Order closed after remittance",
+    "طلب مغلق دون تعديل": "closed order left unchanged",
+    "طلبات تم توريدها": "Remitted orders",
+    "قيمة الأوردر قبل الإلغاء": "Order value before cancellation",
+    "قيمة الطلبات الموردة": "Remitted orders value",
+    "قيمة قبل الإلغاء": "Value before cancellation",
+    "لا توجد طلبات ملغاة مطابقة": "No matching cancelled orders",
+    "لا توجد طلبات موردة في التاريخ المحدد": "No remitted orders on the selected date",
+    "لم يتم تسجيل سبب": "No reason recorded",
+    "مراجعة طلبات اليوم أو أي تاريخ سابق بعد توريدها وفتح تفاصيل كل طلب": "Review today's or any earlier date's orders after remittance and open each order's details",
+    "مندوب؛ تم تجاوز": "rider; skipped",
+    "موافق": "OK",
+    "هل تريد المتابعة؟": "Do you want to continue?",
+    "وقت الإلغاء": "Cancellation time",
+    "ونقله إلى سجل الطلبات الملغاة": "and moved it to the cancelled orders log",
+    "بجاج بوكسر": "Bajaj Boxer"
+});
 const UI_TRANSLATION_KEYS = Object.keys(UI_TRANSLATIONS).sort((a, b) => b.length - a.length);
 const UI_ARABIC_TITLE = 'وصّل - WASSAL | نظام إدارة عمليات التوصيل';
 function applyUiPreferences() {
@@ -318,6 +483,8 @@ function applyUiPreferences() {
     applyUiAttributes(document, lang);
 }
 function applyLanguageToTextNode(node, lang = document.documentElement.lang) {
+    // The language button always shows the other language's own name ("English" / "العربية"); never translate it.
+    if (node.parentElement && node.parentElement.id === 'language-toggle') return;
     if (node.__wassalOriginal === undefined) node.__wassalOriginal = node.nodeValue;
     const original = node.__wassalOriginal;
     const translated = lang === 'en' ? translateUiText(original) : original;
@@ -747,6 +914,12 @@ async function writeAuditLog(actionType, targetId, details) {
 async function saveCloudBackupSnapshot(label) {
     if (!fb || !fb.db || !currentUser || !isAdminUser()) return false;
     try {
+        const snapshotJson = JSON.stringify(appState);
+        // A Firestore document is limited to about 1 MB; report failure instead of pretending it was saved.
+        if (snapshotJson.length > 700000) {
+            console.warn('Cloud snapshot too large for one document:', snapshotJson.length);
+            return false;
+        }
         const snapId = `BKP-${Date.now()}`;
         await fb.setDoc(fb.doc(fb.db, 'wassal_backups', snapId), {
             id: snapId,
@@ -755,7 +928,7 @@ async function saveCloudBackupSnapshot(label) {
             shiftDate: getActiveShiftDate(),
             label: label || `لقطة ${getActiveShiftDate()}`,
             ordersCount: appState.orders.length,
-            snapshotJson: JSON.stringify(appState)
+            snapshotJson
         });
         return true;
     } catch (err) {
@@ -939,22 +1112,22 @@ function cleanupListeners() {
 }
 
 async function ensureUserProfileAndRole(user) {
+    // Accounts are created only by the system admin. A signed-in user without a profile is not activated.
     const userRef = fb.doc(fb.db, 'wassal_users', user.uid);
-    const snap = await fb.getDoc(userRef);
-    if (snap.exists()) {
-        currentUserRole = snap.data().role || 'operator';
-    } else {
-        const allUsersSnap = await fb.getDocs(fb.collection(fb.db, 'wassal_users'));
-        const assignedRole = allUsersSnap.empty ? 'admin' : 'operator';
-        await fb.setDoc(userRef, {
-            uid: user.uid,
-            email: user.email || '',
-            role: assignedRole,
-            createdAt: Date.now()
-        });
-        currentUserRole = assignedRole;
+    let snap = null;
+    try {
+        snap = await fb.getDoc(userRef);
+    } catch (err) {
+        console.error('Profile read failed:', err);
     }
+    if (!snap || !snap.exists()) {
+        showToast('⛔ هذا الحساب غير مفعّل في النظام. تواصل مع مدير النظام.');
+        await fb.signOut(fb.auth);
+        return false;
+    }
+    currentUserRole = snap.data().role === 'admin' ? 'admin' : 'operator';
     applyRolePermissionsUI();
+    return true;
 }
 
 async function initAuthAndFirestore() {
@@ -978,7 +1151,7 @@ async function initAuthAndFirestore() {
             currentUser = user;
             if (lockScreen) lockScreen.classList.add('hidden');
 
-            await ensureUserProfileAndRole(user);
+            if (!(await ensureUserProfileAndRole(user))) return;
 
             // 1. Users list listener
             unsubscribers.push(
@@ -2914,7 +3087,12 @@ function handleRestoreBackupFile(file) {
 
             await withActionLock('restore-backup', async () => {
                 setSyncStatus('pending');
-                await saveCloudBackupSnapshot(`نسخة تلقائية قبل الاستعادة (${getActiveShiftDate()})`);
+                const backedUp = await saveCloudBackupSnapshot(`نسخة تلقائية قبل الاستعادة (${getActiveShiftDate()})`);
+                if (!backedUp) {
+                    setSyncStatus('online');
+                    showToast('⛔ تعذر حفظ النسخة الاحتياطية السحابية. حمّل نسخة JSON على جهازك أولاً. لم يتم تغيير أي شيء.');
+                    return;
+                }
 
                 const ops = [];
                 const finalizedOrderIds = new Set(appState.orders.filter(order => ['settled', 'returned'].includes(order.status)).map(order => String(order.id)));

@@ -14,28 +14,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: { sans: ['Cairo', 'sans-serif'] },
-                    colors: {
-                        obsidian: 'rgb(var(--color-surface-rgb) / <alpha-value>)',
-                        slateDark: 'rgb(var(--color-surface-rgb) / <alpha-value>)',
-                        slateCard: 'rgb(var(--color-surface-rgb) / <alpha-value>)',
-                        slateHover: 'rgb(var(--color-surface-hover-rgb) / <alpha-value>)',
-                        slateBorder: 'rgb(var(--color-border-rgb) / <alpha-value>)',
-                        wassalOrange: 'rgb(var(--color-orange-rgb) / <alpha-value>)',
-                        wassalAmber: 'rgb(var(--color-orange-light-rgb) / <alpha-value>)',
-                        statusPicked: 'rgb(var(--color-orange-light-rgb) / <alpha-value>)',
-                        statusOnway: 'rgb(var(--color-orange-rgb) / <alpha-value>)',
-                        statusDone: 'rgb(var(--color-success-rgb) / <alpha-value>)'
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="stylesheet" href="tailwind.css">
 </head>
 <body class="font-sans antialiased selection:bg-wassalOrange selection:text-black overflow-x-hidden">
 
@@ -201,7 +180,7 @@
         <!-- STICKY TOP BAR WITH HAMBURGER + ADMIN NAME ON THE RIGHT -->
         <header class="sticky top-0 z-30 glass-panel border-b border-slateBorder px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
             <!-- Right Side: 3-Lines Button + Admin Name + Brand Logo -->
-            <div class="flex items-center gap-3">
+            <div class="wassal-hdr-start flex items-center gap-3">
                 <button type="button" data-action="toggle-sidebar" title="فتح القائمة الرئيسية" class="w-10 h-10 rounded-xl bg-slateCard hover:bg-wassalOrange text-white hover:text-black border border-slateBorder hover:border-wassalOrange flex items-center justify-center transition-all shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
                 </button>
@@ -219,7 +198,7 @@
                 </div>
 
                 <!-- Clean Logo Mark (Black/White/Orange) -->
-                <div class="hidden md:flex items-center gap-2 pr-2 border-r border-slateBorder select-none" dir="ltr">
+                <div class="wassal-hdr-logo flex items-center gap-2 select-none" dir="ltr">
                     <img src="logo.PNG" class="header-brand-logo" alt="شعار وصّل WASSAL">
                     <div class="hidden">
                     <svg class="w-10 h-7" viewBox="0 0 280 130" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -244,7 +223,7 @@
             </div>
 
             <!-- Left Side: Quick New Order + Search + Clock -->
-            <div class="flex items-center gap-2 flex-1 sm:flex-initial justify-end">
+            <div class="wassal-hdr-end flex items-center gap-2 flex-1 sm:flex-initial justify-end">
                 <button type="button" id="install-app" class="hidden px-2.5 py-2 rounded-xl bg-wassalOrange text-black text-xs font-bold" aria-label="تثبيت التطبيق">تثبيت التطبيق</button>
                 <button type="button" id="language-toggle" class="px-2.5 py-2 rounded-xl bg-slateDark border border-slateBorder text-white text-xs font-bold" aria-label="Switch language">English</button>
                 <button type="button" id="theme-toggle" class="px-2.5 py-2 rounded-xl bg-slateDark border border-slateBorder text-white text-xs font-bold" aria-label="Switch color theme">

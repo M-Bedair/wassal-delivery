@@ -1,8 +1,9 @@
-const CACHE_NAME = 'wassal-app-shell-v2';
+const CACHE_NAME = 'wassal-app-shell-v3';
 const APP_SHELL = [
     './',
     './index.html',
     './style.css',
+    './tailwind.css',
     './app.js',
     './firebase-config.js',
     './manifest.webmanifest',

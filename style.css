@@ -1389,3 +1389,94 @@ header.glass-panel #install-app.hidden {
         line-height: 1;
     }
 }
+
+/* ===== Mobile header fix (language button, logo, two tidy rows) ===== */
+@media (max-width: 767px) {
+    header.glass-panel {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 8px 12px;
+    }
+    header.glass-panel .wassal-hdr-start {
+        order: 1;
+        flex: 1 1 0;
+        min-width: 0;
+        gap: 8px;
+    }
+    header.glass-panel .wassal-hdr-start #current-user-role-badge,
+    header.glass-panel .wassal-hdr-start #current-user-email {
+        display: none;
+    }
+    header.glass-panel .wassal-hdr-start #current-user-display-name {
+        max-width: 120px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    /* undo the old rule that hid the logo and the language button on phones */
+    header.glass-panel .wassal-hdr-logo,
+    header.glass-panel [dir="rtl"] + .wassal-hdr-logo {
+        display: flex !important;
+        padding: 0;
+        border: 0;
+    }
+    header.glass-panel .wassal-hdr-logo .header-brand-logo {
+        width: 54px;
+        height: 40px;
+    }
+    header.glass-panel .wassal-hdr-end {
+        display: contents;
+    }
+    header.glass-panel #install-app {
+        order: 2;
+    }
+    header.glass-panel #language-toggle {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        order: 2;
+        min-width: 72px;
+        border-color: var(--color-orange, #ff6b00);
+        font-weight: 800;
+    }
+    header.glass-panel #theme-toggle {
+        order: 2;
+    }
+    header.glass-panel .wassal-hdr-end > .relative {
+        order: 4;
+        flex: 1 1 0;
+        width: auto;
+        min-width: 0;
+    }
+    header.glass-panel [data-action="open-new-order"] {
+        order: 4;
+        width: auto;
+        font-size: 12px;
+        padding-inline: 12px;
+        overflow: visible;
+        white-space: nowrap;
+    }
+    header.glass-panel [data-action="open-new-order"]::before {
+        content: none;
+    }
+    header.glass-panel .wassal-hdr-end::before {
+        content: "";
+        order: 3;
+        flex-basis: 100%;
+        height: 0;
+    }
+}
+@media (min-width: 768px) {
+    header.glass-panel .wassal-hdr-logo {
+        padding-right: 8px;
+        border-right: 1px solid var(--color-border, #2a2a2a);
+    }
+}
+@media (max-width: 767px) {
+    header.glass-panel .wassal-hdr-logo { flex: 0 0 auto; }
+    header.glass-panel .wassal-hdr-start > div:not(.wassal-hdr-logo) { min-width: 0; }
+    header.glass-panel .wassal-hdr-start #current-user-display-name { max-width: 84px; }
+}
